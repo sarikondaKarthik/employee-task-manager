@@ -8,3 +8,5 @@ def subtract(a, b):
 
 print("Addition:", add(10, 20))
 print("Subtraction:", subtract(20, 10))
+def greet():
+    return "Hi from another branch"
